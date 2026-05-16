@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sauce-labs-backpack",
+    "name": "Sauce Labs Backpack",
+    "addButtonId": "add-to-cart-sauce-labs-backpack",
+    "removeButtonId": "remove-sauce-labs-backpack"
+  },
+  {
+    "id": "sauce-labs-bike-light",
+    "name": "Sauce Labs Bike Light",
+    "addButtonId": "add-to-cart-sauce-labs-bike-light",
+    "removeButtonId": "remove-sauce-labs-bike-light"
+  },
+  {
+    "id": "sauce-labs-bolt-t-shirt",
+    "name": "Sauce Labs Bolt T-Shirt",
+    "addButtonId": "add-to-cart-sauce-labs-bolt-t-shirt",
+    "removeButtonId": "remove-sauce-labs-bolt-t-shirt"
+  }
+]
